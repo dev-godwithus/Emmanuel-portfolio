@@ -37,7 +37,7 @@ const projects = [
       "A landing page concept connecting learners with practical opportunities through clear messaging, structured content and focused calls to action.",
     tags: ["HTML", "CSS", "JavaScript", "Responsive UI"],
     image: projectImage1,
-    link: "https://godwithus17.github.io/SkillBridge/",
+    link: "https://dev-godwithus.github.io/SkillBridge/",
   },
   {
     id: "meenacon",
@@ -48,7 +48,7 @@ const projects = [
       "A warm, conversion-focused landing page built to introduce an event, communicate its message and guide visitors toward taking action.",
     tags: ["HTML", "CSS", "JavaScript", "Node.js"],
     image: projectImage2,
-    link: "https://godwithus17.github.io/MeenaconcHeartShow/",
+    link: "https://dev-godwithus.github.io/MeenaconcHeartShow/",
   },
 ];
 export default function PortfolioSection({ refProp }) {
