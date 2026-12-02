@@ -31,7 +31,7 @@ export default function Footer() {
         </div>
         <div className="footer-socials">
           <a
-            href="https://github.com/GodWithUs17"
+            href="https://github.com/dev-godwithus"
             aria-label="GitHub"
             target="_blank"
             rel="noreferrer"
